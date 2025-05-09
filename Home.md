@@ -10,5 +10,8 @@ Managing personal and household finances can be a daunting task, especially for 
 * Tech support: Joshua Amaya
 * Software developer: Ben Kidder
 ## Sprint plans
+Sprint 1 was used to develop a frontend and sprint 2 was used to develop a backend and continue frontend development.
 ## Sprint retrospectives
+Sprint 1 required more planning for the technology that was going to be used and the implementation. This is where Expo development started, and where it was planned to write a backend in Flask and SQL. During Sprint 2, as the frontend was developed, SupaBase was used to simplify account management and data storage while other backend options were developed.
 ## Scrum meetings
+Meetings were planned for Wednesday nights and were usually about an hour. 
