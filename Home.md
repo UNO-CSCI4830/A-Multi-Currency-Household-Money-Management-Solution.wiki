@@ -14,4 +14,4 @@ Sprint 1 was used to develop a frontend and sprint 2 was used to develop a backe
 ## Sprint retrospectives
 Sprint 1 required more planning for the technology that was going to be used and the implementation. This is where Expo development started, and where it was planned to write a backend in Flask and SQL. During Sprint 2, as the frontend was developed, SupaBase was used to simplify account management and data storage while other backend options were developed.
 ## Scrum meetings
-Meetings were planned for Wednesday nights and were usually about an hour. 
+Meetings were planned for Wednesday nights and were usually about an hour. The meetings mostly consisted of planning for future development.
